@@ -1,0 +1,65 @@
+╔══════════════════════════════════════════════════════════════╗
+║          HORIZON MABATI - DEPLOYMENT CHECKLIST               ║
+╚══════════════════════════════════════════════════════════════╝
+
+✅ READY TO DEPLOY!
+
+📋 Pre-Deployment Check:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ All product images loaded
+✓ Corrugated sheets image (your new photo)
+✓ Map shows Mombasa Road, GM area
+✓ All 3 locations listed (Nairobi, Kisumu, Eldoret)
+✓ Phone: 0797407195
+✓ WhatsApp link working
+✓ Payment details in footer
+✓ Dropdown menus auto-close (mobile friendly)
+✓ Build successful
+✓ All files ready
+
+📍 Locations Displayed:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• Nairobi: Mombasa Road at GM (Opposite GM Bus Stop)
+• Kisumu: Airport Road at Obuga Bypass  
+• Eldoret: Eldoret Town, next to Kenya Power
+
+🚀 TO DEPLOY - Follow these steps:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. READ: VERCEL_DEPLOY.md (step-by-step guide)
+   
+2. QUICK STEPS:
+   - Create GitHub repository
+   - Push code: git init → git add . → git commit → git push
+   - Go to vercel.com
+   - Import your GitHub repo
+   - Click "Deploy"
+   - Done in 5 minutes! 🎉
+
+📁 Important Files:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ package.json       (dependencies)
+✓ vercel.json        (deployment config)
+✓ index.html         (entry point)
+✓ src/main.tsx       (React entry)
+✓ src/app/App.tsx    (main app - 836 lines)
+✓ .gitignore         (git config)
+✓ README.md          (documentation)
+✓ VERCEL_DEPLOY.md   (deployment guide)
+
+🌐 After Deployment:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Your site will be live at:
+→ https://your-project-name.vercel.app
+
+You can add custom domain later:
+→ horizonmabati.co.ke (or your preferred domain)
+
+💡 Need Help?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Read VERCEL_DEPLOY.md for detailed instructions
+Vercel has 24/7 support chat
+
+═══════════════════════════════════════════════════════════════
+Everything is ready! Open VERCEL_DEPLOY.md to start. 🚀
+═══════════════════════════════════════════════════════════════
